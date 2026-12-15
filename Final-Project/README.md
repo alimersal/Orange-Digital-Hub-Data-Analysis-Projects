@@ -66,7 +66,7 @@
 </td>
 <td>
 
-- Analyzed **100K+ orders** (2016–2018)
+- Analyzed **99K+ orders** (2016–2018)
 - Identified revenue trends & peaks
 - Profiled top categories & sellers
 - Measured satisfaction via reviews
