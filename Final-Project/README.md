@@ -112,7 +112,7 @@
 | File | Type | Size | Action |
 |:-----|:----:|:----:|:------:|
 | 📈 Power BI Dashboard | `.pbix` | ~42 MB | [⬇️ Download](https://github.com/alimersal/Orange-Digital-Hub-Data-Analysis-Projects/raw/master/Final-Project/Olist_PowerBI_Dashboard.pbix) |
-| 📓 End-to-End Notebook | `.ipynb` | ~4.3 MB | [⬇️ Download](https://github.com/alimersal/Orange-Digital-Hub-Data-Analysis-Projects/raw/master/Final-Project/Olist_End_to_End_Data_Analytics_Project.ipynb?download=1) |
+| 📓 End-to-End Notebook | `.ipynb` | ~4.3 MB | [⬇️ Download](https://github.com/alimersal/Orange-Digital-Hub-Data-Analysis-Projects/releases/download/V1.0/Olist_End_to_End_Data_Analytics_Project.ipynb) |
 | 🗜️ Power BI CSV Exports | `.zip` | ~36 MB | [⬇️ Download](https://github.com/alimersal/Orange-Digital-Hub-Data-Analysis-Projects/raw/master/Final-Project/PowerBI_CSV_Exports.zip) |
 
 </div>
