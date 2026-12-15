@@ -200,7 +200,7 @@
       <p><strong>Data Analyst</strong> | Orange Digital Hub Graduate</p>
       <p><em>"Data is not just numbers — it's the story behind every business decision."</em></p>
       <p>
-        <a href="https://www.linkedin.com/in/alimersal"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+        <a href="https://www.linkedin.com/in/ali-mersal-7116641bb/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
         <a href="https://github.com/alimersal"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
       </p>
     </td>
