@@ -99,10 +99,10 @@
 | File | Type | Size | Action |
 |:-----|:----:|:----:|:------:|
 | 🎬 Dashboard Demo Video | `.mp4` | ~53 MB | [▶ Watch](Demo.mp4) |
-| 📊 Project Presentation | `.pptx` | ~1.2 MB | [👁️ View](Olist_Project_Presentation.pptx) |
-| 🐍 Python Notebook Summary | `.pptx` | ~400 KB | [👁️ View](Python_Notebook_Summery.pptx) |
+| 📊 Project Presentation | `.pptx` | ~1.2 MB | [👁️ View Online](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/alimersal/Orange-Digital-Hub-Data-Analysis-Projects/raw/master/Final-Project/Olist_Project_Presentation.pptx) |
+| 🐍 Python Notebook Summary | `.pptx` | ~400 KB | [👁️ View Online](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/alimersal/Orange-Digital-Hub-Data-Analysis-Projects/raw/master/Final-Project/Python_Notebook_Summery.pptx) |
 | 📈 Power BI Dashboard | `.pbix` | ~42 MB | [⬇️ Download](Olist_PowerBI_Dashboard.pbix) |
-| 📗 Excel Analytics Report | `.xlsx` | ~15 MB | [⬇️ Download](Olist_Analytics_Report_from_code.xlsx) |
+| 📗 Excel Analytics Report | `.xlsx` | ~15 MB | [👁️ View Online](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/alimersal/Orange-Digital-Hub-Data-Analysis-Projects/raw/master/Final-Project/Olist_Analytics_Report_from_code.xlsx) |
 | 📓 End-to-End Notebook | `.ipynb` | ~4.3 MB | [⬇️ Download](Olist_End_to_End_Data_Analytics_Project.ipynb) |
 | 🗜️ Power BI CSV Exports | `.zip` | ~36 MB | [⬇️ Download](PowerBI_CSV_Exports.zip) |
 
@@ -119,11 +119,11 @@
 <img src="Assests/1.png" width="92%" />
 <br/><br/>
 
-<h3>🚚 Page 2 — Customer & Delivery &nbsp;&nbsp;<sub><code>12.10 Avg Delivery Days</code> · <code>7.57% Late Delivery</code> · <code>0.63% Cancellation</code> · <code>Freight Ratio</code> · <code>Monthly Trend</code></sub></h3>
+<h3>🚚 Page 2 — Customer & Delivery &nbsp;&nbsp;<sub><code>12.10 Avg Delivery Days</code> · <code>7.57% Late Delivery</code> · <code>0.63% Cancellation</code> · <code>Freight Ratio</code></sub></h3>
 <img src="Assests/2.png" width="92%" />
 <br/><br/>
 
-<h3>🤖 Page 3 — ML Model Accuracy &nbsp;&nbsp;<sub><code>77.39% Accuracy</code> · <code>85.49% Precision</code> · <code>85.93% Recall</code> · <code>85.71 F1 Score</code> · <code>Risk Distribution</code></sub></h3>
+<h3>🤖 Page 3 — ML Model Accuracy &nbsp;&nbsp;<sub><code>77.39% Accuracy</code> · <code>85.49% Precision</code> · <code>85.93% Recall</code> · <code>85.71 F1 Score</code></sub></h3>
 <img src="Assests/3.png" width="92%" />
 <br/><br/>
 
