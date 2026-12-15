@@ -2,9 +2,13 @@
 
 <img src="Assests/hero-banner.svg" alt="Olist E-Commerce Analytics Banner" width="100%" />
 
+<br/>
+
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=900&color=FF6B00&center=true&vCenter=true&width=800&lines=🚀+Turning+Raw+Data+into+Business+Decisions;📊+99K%2B+Orders+Analyzed+•+Multi-Table+Joins;💡+Interactive+Dashboards+%2B+Executive+Reports;🏆+Orange+Digital+Hub+Final+Project" alt="Typing SVG" />
 </a>
+
+<br/>
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
