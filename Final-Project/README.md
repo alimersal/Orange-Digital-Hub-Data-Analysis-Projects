@@ -101,7 +101,7 @@
 
 | File | Type | Size | Action |
 |:-----|:----:|:----:|:------:|
-| 🎬 Dashboard Demo Video | `.mp4` | ~53 MB | [▶ Watch](Demo.mp4) |
+| 🎬 Dashboard Demo Video | `.mp4` | ~53 MB | [▶ Watch](https://drive.google.com/file/d/16KKRlx3cjnF8ChUJvMFikwMTZiCGlbdb/view?usp=sharing) |
 | 📊 Project Presentation | `.pptx` | ~1.2 MB | [👁️ View Online](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/alimersal/Orange-Digital-Hub-Data-Analysis-Projects/raw/master/Final-Project/Olist_Project_Presentation.pptx) |
 | 🐍 Python Notebook Summary | `.pptx` | ~400 KB | [👁️ View Online](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/alimersal/Orange-Digital-Hub-Data-Analysis-Projects/raw/master/Final-Project/Python_Notebook_Summery.pptx) |
 | 📗 Excel Analytics Report | `.xlsx` | ~15 MB | [👁️ View Online](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/alimersal/Orange-Digital-Hub-Data-Analysis-Projects/raw/master/Final-Project/Olist_Analytics_Report_from_code.xlsx) |
@@ -156,7 +156,6 @@
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white)
 
 </div>
 <img src="Assests/divider.svg" width="100%" alt="Divider" />
