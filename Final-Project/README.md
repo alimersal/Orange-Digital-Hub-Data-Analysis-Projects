@@ -3,7 +3,7 @@
 <img src="Assests/hero-banner.svg" alt="Olist E-Commerce Analytics Banner" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=900&color=FF6B00&center=true&vCenter=true&width=800&lines=🚀+Turning+Raw+Data+into+Business+Decisions;📊+99K%2B+Orders+Analyzed+•+Multi-Table+Joins;💡+Interactive+Dashboards+%2B+Executive+Reports;🏆+Orange+Digital+Hub+Final+Project" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=900&color=FF6B00&center=true&vCenter=true&width=800&lines=🚀+Turning+Raw+Data+into+Business+Decisions;📊+99K%2B+Orders+Analyzed+•+Multi-Table+Joins;💡+Interactive+Dashboards+%2B+Executive+Reports;🏆+Orange+Digital+Hub+Final+Project" alt="Typing SVG" />
 </a>
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -126,7 +126,6 @@
 <h3>📦 Page 4 — Product & Seller &nbsp;&nbsp;<sub><code>Revenue Treemap</code> · <code>Orders by Seller State</code> · <code>Quarterly Revenue</code> · <code>Avg Review by Category</code></sub></h3>
 <img src="Assests/4.png" width="92%" />
 
-<img src="Assests/4.png" width="92%" />
 </div>
 
 <img src="Assests/divider.svg" width="100%" alt="Divider" />
