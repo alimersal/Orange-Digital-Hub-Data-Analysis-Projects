@@ -30,8 +30,9 @@
 | 01 | 📌 Project Overview | [Go ↗](#-project-overview) |
 | 02 | 🚀 Resources & Demo | [Go ↗](#-project-resources--demo) |
 | 03 | 🖼️ Dashboard Showcase | [Go ↗](#️-dashboard-showcase) |
-| 04 | 📁 Repository Structure | [Go ↗](#-repository-structure) |
-| 05 | 👨‍💻 Author | [Go ↗](#-author) |
+| 04 | 🛠️ Skills & Tools | [Go ↗](#️-skills--tools-acquired) |
+| 05 | 📁 Repository Structure | [Go ↗](#-repository-structure) |
+| 06 | 👨‍💻 Author | [Go ↗](#-author) |
 
 </div>
 
@@ -96,13 +97,20 @@
 
 <div align="center">
 
+### 🎬 Watch & View
+
 | File | Type | Size | Action |
 |:-----|:----:|:----:|:------:|
 | 🎬 Dashboard Demo Video | `.mp4` | ~53 MB | [▶ Watch](Demo.mp4) |
 | 📊 Project Presentation | `.pptx` | ~1.2 MB | [👁️ View Online](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/alimersal/Orange-Digital-Hub-Data-Analysis-Projects/raw/master/Final-Project/Olist_Project_Presentation.pptx) |
 | 🐍 Python Notebook Summary | `.pptx` | ~400 KB | [👁️ View Online](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/alimersal/Orange-Digital-Hub-Data-Analysis-Projects/raw/master/Final-Project/Python_Notebook_Summery.pptx) |
-| 📈 Power BI Dashboard | `.pbix` | ~42 MB | [⬇️ Download](Olist_PowerBI_Dashboard.pbix) |
 | 📗 Excel Analytics Report | `.xlsx` | ~15 MB | [👁️ View Online](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/alimersal/Orange-Digital-Hub-Data-Analysis-Projects/raw/master/Final-Project/Olist_Analytics_Report_from_code.xlsx) |
+
+### ⬇️ Download
+
+| File | Type | Size | Action |
+|:-----|:----:|:----:|:------:|
+| 📈 Power BI Dashboard | `.pbix` | ~42 MB | [⬇️ Download](Olist_PowerBI_Dashboard.pbix) |
 | 📓 End-to-End Notebook | `.ipynb` | ~4.3 MB | [⬇️ Download](Olist_End_to_End_Data_Analytics_Project.ipynb) |
 | 🗜️ Power BI CSV Exports | `.zip` | ~36 MB | [⬇️ Download](PowerBI_CSV_Exports.zip) |
 
@@ -159,10 +167,10 @@
 📦 Final-Project/
 │
 ├── 📂 Assests/
-│   ├── 🖼️  1.png               ← Executive KPI Dashboard View
-│   ├── 🖼️  2.png               ← Sales & Revenue Trends View
-│   ├── 🖼️  3.png               ← Delivery & Logistics View
-│   └── 🖼️  4.png               ← Customer & Seller View
+│   ├── 🖼️  1.png               ← Sales Overview
+│   ├── 🖼️  2.png               ← Customer & Delivery
+│   ├── 🖼️  3.png               ← ML Model Accuracy
+│   └── 🖼️  4.png               ← Product & Seller
 │
 ├── 🎬  Demo.mp4                 ← Full Dashboard Video Walkthrough
 ├── 📓  Olist_End_to_End_Data_Analytics_Project.ipynb
