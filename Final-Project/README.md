@@ -32,7 +32,7 @@
 | 03 | 🖼️ Dashboard Showcase | [Go ↗](#️-dashboard-showcase) |
 | 04 | 🛠️ Skills & Tools | [Go ↗](#️-skills--tools-acquired) |
 | 05 | 📁 Repository Structure | [Go ↗](#-repository-structure) |
-| 06 | 👨‍💻 Author | [Go ↗](#-author) |
+| 06 | 👤 Author | [Go ↗](#-author) |
 
 </div>
 
@@ -185,7 +185,7 @@
 <img src="Assests/divider.svg" width="100%" alt="Divider" />
 
 
-## 👨‍💻 Author
+## 👤 Author
 
 <div align="center">
 
